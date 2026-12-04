@@ -84,7 +84,8 @@ For each month:
 
 Also give:
 - subtitle: one short line for the opening slide, in plain words.
-- closing: 1-2 post IDs from anywhere in the year that make a good ending.
+- closing: 1-2 post IDs from anywhere in the year that make a good ending,
+  not ones already used as a month's hero.
 
 Only use IDs that appear below. Months with no posts are left out.
 {''.join(chr(10) + l for l in lines)}"""
