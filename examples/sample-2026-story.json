@@ -1,0 +1,117 @@
+{
+ "subtitle": "A year of leaving, building and staying",
+ "months": [
+  {
+   "month": 1,
+   "caption": "About to start",
+   "hero": "sample03",
+   "picks": [
+    "sample00",
+    "sample02"
+   ]
+  },
+  {
+   "month": 2,
+   "caption": "Sawdust and old paint",
+   "hero": "sample05",
+   "picks": [
+    "sample04",
+    "sample07"
+   ]
+  },
+  {
+   "month": 3,
+   "caption": "It's still a chair",
+   "hero": "sample09",
+   "picks": [
+    "sample08",
+    "sample10",
+    "sample11"
+   ]
+  },
+  {
+   "month": 4,
+   "caption": "The best review so far",
+   "hero": "sample13",
+   "picks": [
+    "sample12",
+    "sample14"
+   ]
+  },
+  {
+   "month": 5,
+   "caption": "Quietly swept the floor",
+   "hero": "sample17",
+   "picks": [
+    "sample15",
+    "sample16"
+   ]
+  },
+  {
+   "month": 6,
+   "caption": "Twelve chairs, eight weeks",
+   "hero": "sample19",
+   "picks": [
+    "sample18",
+    "sample20"
+   ]
+  },
+  {
+   "month": 7,
+   "caption": "Say the price out loud",
+   "hero": "sample22",
+   "picks": [
+    "sample21",
+    "sample23"
+   ]
+  },
+  {
+   "month": 8,
+   "caption": "Closing for a week",
+   "hero": "sample26",
+   "picks": [
+    "sample24",
+    "sample25"
+   ]
+  },
+  {
+   "month": 9,
+   "caption": "Strangers sitting on them",
+   "hero": "sample28",
+   "picks": [
+    "sample27",
+    "sample29"
+   ]
+  },
+  {
+   "month": 10,
+   "caption": "The work I want to be known for",
+   "hero": "sample32",
+   "picks": [
+    "sample30",
+    "sample31"
+   ]
+  },
+  {
+   "month": 11,
+   "caption": "A waiting list",
+   "hero": "sample34",
+   "picks": [
+    "sample33",
+    "sample35"
+   ]
+  },
+  {
+   "month": 12,
+   "caption": "Something that is mine",
+   "hero": "sample37",
+   "picks": [
+    "sample36"
+   ]
+  }
+ ],
+ "closing": [
+  "sample35",
+  "sample00"
+ ]
+}
